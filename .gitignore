@@ -1,0 +1,38 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+.env
+.env.*
+!.env.example
+
+.vscode/
+
+.DS_Store
+Thumbs.db
+
+evals/results/*.json
+
+# Node.js
+node_modules/
+dist/
+build/
+coverage/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local databases and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Secrets
+.env
+.env.*
+!.env.example
